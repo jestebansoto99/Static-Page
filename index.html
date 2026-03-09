@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Jeison Soto</title>
+    <style>
+        body {
+            background-color: #abffeadc;
+            font-family: Verdana, Geneva, Tahoma, sans-serif; 
+            text-align: center;
+            padding: 20px; 
+            display: flex;
+            flex-direction: column; 
+            margin: 0;
+            min-height: 100vh; 
+            align-items: center;
+        }
+
+        header {
+            background-color: #17c8f5;
+            color: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 5px;
+            width: 90%; 
+            font-weight: bold;
+            font-size: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 { color: #000000; margin-top: 20px; }
+
+        p { color: #666; font-size: 18px; line-height: 1.6; }
+
+        .Biography {
+            background-color: #fff;
+            color: #333;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            width: 90%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+       
+        .contenedor {
+            display: flex; 
+            flex-wrap: wrap; 
+            width: 95%;
+            min-height: 300px; 
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .Caja, .Caja2 {
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            flex: 1; 
+            min-width: 250px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .Caja { 
+            background-color: #4ccfc9; 
+            color: white; 
+        }
+        
+        .Caja2 { 
+            background-color: #17c8f5; 
+            color: white; }
+
+        .Caja p, .Caja2 p { 
+            color: rgb(37, 37, 37); 
+            font-size: 15px;
+         }
+        
+        .h1-blanco { 
+            color: #ffffff; 
+            font-size: 22px; 
+            margin-bottom: 10px; }
+
+        
+        footer {
+            background-color: #333;
+            color: white;
+            width: 100%;
+            padding: 20px 0;
+            margin-top: auto; 
+            border-radius: 10px 10px 0 0;
+        }
+
+        footer p { 
+            color: #ddd; 
+            font-size: 14px; 
+            margin: 5px 0; 
+        }
+
+        .footer-datos { 
+            font-weight: 
+            bold; color: #17c8f5; 
+        }
+        
+        .boton-saludo {
+    background-color: #17c8f5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 15px 0;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.boton-saludo:hover {
+    background-color: #4ccfc9;
+    transform: scale(1.05); 
+}
+
+    </style>
+</head>
+<body>
+    <script>
+        function mostrarSaludo() {
+            alert("¡Hola! Gracias por visitar mi página. Soy Jeison Soto y es un gusto saludarte.");
+        }
+    </script>
+
+    <header>
+        Jeison Soto
+    </header>
+
+    <h1>Bienvenido a mi Página Estática</h1>
+    
+    <div class="Biography">
+        <p>Mi nombre es <strong>Jeison Soto</strong>, tengo 19 años y soy un
+             apasionado de la tecnología. Me encanta aprender sobre nuevas 
+             tendencias en el mundo digital y compartir mis conocimientos con los demás.</p>
+             <button onclick="mostrarSaludo()" class="boton-saludo">
+                ¡Haz clic aquí!
+    </div>
+
+    <div class="contenedor">
+        <div class="Caja">
+            <h3>Proyectos</h3>
+            <p>Explorando el desarrollo frontend y el diseño de interfaces modernas.</p>
+        </div>
+        
+        <div class="Caja2">
+            <h2 class="h1-blanco">Habilidades Técnicas</h2>
+            <p>Diseño digital, edición de piezas gráficas, tipografía y composición visual. Conocimientos en HTML5 y CSS3.</p>
+        </div>
+
+        <div class="Caja">
+            <h3>Metas</h3>
+            <p>Seguir creciendo profesionalmente y contribuir al desarrollo de proyectos innovadores.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 - Diseñado por <span class="footer-datos">Jeison Soto</span></p>
+        <p>Contacto: <a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWsdJKtPVvPnbsVJrrpXDKTxpskThlBbHchQTVZnsSNVxxvdfDDmNPxxXwvnjFXWZtkJFmRMg" class="footer-datos">jeisonsotog09@gmail.com</a></p>
+        <p>Barranquilla, Colombia</p>
+    </footer>
+
+</body>
+</html>
